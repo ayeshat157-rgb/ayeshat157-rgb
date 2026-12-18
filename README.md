@@ -77,10 +77,16 @@
 <a href="https://github.com/ayeshat157-rgb/nexus-erp">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=ayeshat157-rgb&repo=nexus-erp&theme=tokyonight&hide_border=true" alt="nexus-erp"/>
 </a>
-<a href="https://github.com/ayeshat157-rgb/notes-to-word">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ayeshat157-rgb&repo=notes-to-word&theme=tokyonight&hide_border=true" alt="notes-to-word"/>
-</a>
 
+</div>
+
+### ⚡ NEXUS ERP (PowerGrid Optimizer)
+My **final year project**, an ERP-style system. The final iteration (Dec 2026) focused on:
+- 🎨 **UI refresh:** a redesigned frontend with **light and dark modes** (light-blue and dark-blue themes, Reclota font), with functionality left unchanged
+- 🧪 **Test automation:** **GitHub Actions** running test cases and smoke tests, with emailed reports
+- 🚢 **Deployment:** shipped through a **CI/CD pipeline**
+
+<div align="center">
 </div>
 
 ---
