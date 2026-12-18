@@ -74,14 +74,22 @@
 <a href="https://github.com/ayeshat157-rgb/ClearWatch">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=ayeshat157-rgb&repo=ClearWatch&theme=tokyonight&hide_border=true" alt="ClearWatch"/>
 </a>
-<a href="https://github.com/ayeshat157-rgb/nexus-erp">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ayeshat157-rgb&repo=nexus-erp&theme=tokyonight&hide_border=true" alt="nexus-erp"/>
+<a href="https://github.com/ZainabFatima10/NEXUSERP">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ZainabFatima10&repo=NEXUSERP&theme=tokyonight&hide_border=true" alt="NEXUS ERP"/>
 </a>
 
 </div>
 
 ### ⚡ NEXUS ERP (PowerGrid Optimizer)
-My **final year project**, an ERP-style system. The final iteration (Dec 2026) focused on:
+My **final year project**: a full-stack ERP platform for Pakistan's electricity distribution companies, bringing four things into one system:
+- 🔮 **AI forecasting:** outage and demand prediction with **XGBoost** models
+- ⛓️ **Blockchain verification:** procurement and billing verified with **Hyperledger Fabric** smart contracts
+- 🎙️ **VEMA:** a voice-automated complaint system built on **Whisper, Kokoro and an Ollama LLM**, with tickets graded by severity
+- 📦 **Smart inventory:** **n8n** workflows that email vendors for automated reordering
+
+**Stack:** FastAPI, PostgreSQL, React, TypeScript, Vite, Tailwind, with a marketing site and a role-based admin dashboard.
+
+The final iteration (Dec 2026) focused on:
 - 🎨 **UI refresh:** a redesigned frontend with **light and dark modes** (light-blue and dark-blue themes, Reclota font), with functionality left unchanged
 - 🧪 **Test automation:** **GitHub Actions** running test cases and smoke tests, with emailed reports
 - 🚢 **Deployment:** shipped through a **CI/CD pipeline**
