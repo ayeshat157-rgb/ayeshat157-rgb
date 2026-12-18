@@ -11,7 +11,7 @@
 
 <!-- 2. Typing animation -->
 <a href="https://github.com/ayeshat157-rgb">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&width=720&height=50&lines=AI+Engineer;Computer+Vision+%7C+NLP+%7C+ML;Building+ClearWatch;Turning+ideas+into+products" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&width=720&height=50&lines=AI+Engineer;Computer+Vision+%7C+NLP+%7C+ML;Creator+of+ClearWatch;Turning+ideas+into+products" alt="Typing animation" />
 </a>
 
 <!-- 3. Wave divider -->
@@ -42,7 +42,7 @@
 </div>
 
 - 🧠 I work across **Machine Learning, Computer Vision and NLP**
-- 🚀 Currently building **ClearWatch**, a personalized content safety platform for movies and TV shows
+- 🚀 Built **ClearWatch**, a personalized content safety platform for movies and TV shows
 - 📈 I also come from a **sales and marketing** background, so I build products with an eye on the people who will actually use and buy them
 - 🤝 Open to collaborations, internships and interesting problems <!-- EDIT: change this line to match what you're looking for -->
 
