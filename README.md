@@ -99,27 +99,11 @@ The final iteration (Dec 2026) focused on:
 
 ---
 
-## 📊 GitHub Stats
+## 💻 Languages I Build With
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ayeshat157-rgb&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F5FF&icon_color=FF00E5" alt="GitHub stats"/>
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshat157-rgb&layout=compact&theme=tokyonight&hide_border=true&title_color=00F5FF" alt="Top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=ayeshat157-rgb&theme=tokyonight&hide_border=true&ring=FF00E5&fire=FF00E5&currStreakLabel=00F5FF" alt="Streak stats"/>
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<!-- 7b. Trophy card -->
-<img src="https://github-profile-trophy.vercel.app/?username=ayeshat157-rgb&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies"/>
 
 </div>
 
